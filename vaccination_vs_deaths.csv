@@ -1,0 +1,126 @@
+location,fully_vaccinated_pct,deaths_per_million,vaccination_group
+Afghanistan,45.3,197.0,40-60%
+Albania,45.2,1276.0,40-60%
+Algeria,14.3,151.0,0-40%
+Argentina,76.9,2882.0,60-80%
+Armenia,35.8,3049.0,0-40%
+Azerbaijan,47.2,1006.0,40-60%
+Brazil,83.8,3348.0,80%+
+Brunei,98.1,400.0,80%+
+Bulgaria,30.4,5681.0,0-40%
+Cambodia,85.4,178.0,80%+
+Cameroon,11.6,71.0,0-40%
+Canada,81.8,1424.0,80%+
+Guatemala,40.0,1132.0,0-40%
+Hungary,64.1,5073.0,60-80%
+India,66.8,375.0,60-80%
+Indonesia,62.7,581.0,60-80%
+Iran,65.4,1640.0,60-80%
+Ireland,79.6,1917.0,60-80%
+Italy,83.0,3330.0,80%+
+Jamaica,26.8,1280.0,0-40%
+Kenya,20.4,105.0,0-40%
+Kuwait,72.9,560.0,60-80%
+Libya,17.1,891.0,0-40%
+Sweden,72.4,2818.0,60-80%
+Thailand,74.6,488.0,60-80%
+Trinidad and Tobago,48.1,2935.0,40-60%
+Tunisia,52.8,2428.0,40-60%
+Turkey,61.1,1165.0,60-80%
+Uganda,27.6,77.0,0-40%
+Ukraine,38.3,2678.0,0-40%
+United States,67.5,3633.0,60-80%
+Venezuela,53.0,208.0,40-60%
+Zambia,45.7,202.0,40-60%
+China,90.1,86.0,80%+
+Cuba,90.9,771.0,80%+
+Democratic Republic of Congo,14.1,14.0,0-40%
+Denmark,79.8,1696.0,60-80%
+Dominican Republic,54.6,390.0,40-60%
+Ecuador,79.9,2023.0,60-80%
+Egypt,37.6,220.0,0-40%
+El Salvador,70.0,674.0,60-80%
+Estonia,63.9,2549.0,60-80%
+Finland,78.1,2059.0,60-80%
+France,80.3,2538.0,80%+
+Germany,75.6,2081.0,60-80%
+Luxembourg,5.8,1531.0,0-40%
+Malaysia,79.4,1077.0,60-80%
+Maldives,73.5,603.0,60-80%
+Malta,89.3,2172.0,80%+
+Mauritius,85.3,842.0,80%+
+Moldova,35.5,4043.0,0-40%
+Mozambique,65.3,69.0,60-80%
+Namibia,19.1,1422.0,0-40%
+New Zealand,83.6,884.0,80%+
+Nigeria,36.4,14.0,0-40%
+North Macedonia,45.5,5429.0,40-60%
+Norway,74.4,1050.0,60-80%
+Oman,64.5,978.0,60-80%
+Paraguay,52.5,2941.0,40-60%
+Philippines,68.8,587.0,60-80%
+Poland,59.2,3158.0,40-60%
+Portugal,85.5,2848.0,80%+
+Qatar,98.6,239.0,80%+
+Romania,42.3,3605.0,40-60%
+Rwanda,76.2,108.0,60-80%
+Saudi Arabia,79.0,300.0,60-80%
+Serbia,48.3,2659.0,40-60%
+Singapore,92.9,358.0,80%+
+Slovakia,51.0,3910.0,40-60%
+Slovenia,57.8,4687.0,40-60%
+South Korea,85.6,694.0,80%+
+Angola,27.0,54.0,0-40%
+Australia,82.6,963.0,80%+
+Austria,73.7,2486.0,60-80%
+Bahrain,80.0,1002.0,60-80%
+Bangladesh,84.0,174.0,80%+
+Barbados,54.9,2104.0,40-60%
+Belarus,69.9,776.0,60-80%
+Belgium,78.8,2950.0,60-80%
+Bolivia,51.0,1854.0,40-60%
+Bosnia and Herzegovina,26.4,5123.0,0-40%
+Botswana,68.2,1148.0,60-80%
+Greece,73.4,3867.0,60-80%
+Honduras,55.9,1062.0,40-60%
+Iceland,78.3,489.0,60-80%
+Iraq,18.0,576.0,0-40%
+Israel,70.1,1396.0,60-80%
+Japan,82.8,598.0,80%+
+Jordan,40.5,1255.0,40-60%
+Kazakhstan,53.1,952.0,40-60%
+Kosovo,48.0,1870.0,40-60%
+Laos,69.1,89.0,60-80%
+Latvia,69.4,4116.0,60-80%
+Lebanon,42.0,1906.0,40-60%
+Lithuania,66.8,3525.0,60-80%
+United Arab Emirates,95.6,229.0,80%+
+United Kingdom,74.4,3412.0,60-80%
+Uruguay,85.6,2270.0,80%+
+Uzbekistan,52.8,29.0,40-60%
+Vietnam,86.2,433.0,80%+
+Zimbabwe,35.2,357.0,0-40%
+Chile,90.5,3299.0,80%+
+Colombia,71.9,2761.0,60-80%
+Costa Rica,86.0,1850.0,80%+
+Croatia,57.6,4814.0,40-60%
+Cyprus,49.3,1025.0,40-60%
+Czechia,64.6,4122.0,60-80%
+Ethiopia,34.8,60.0,0-40%
+Georgia,33.6,4520.0,0-40%
+Ghana,32.5,44.0,0-40%
+Mexico,63.6,2606.0,60-80%
+Mongolia,64.5,631.0,60-80%
+Montenegro,46.3,4318.0,40-60%
+Morocco,63.0,437.0,60-80%
+Myanmar,66.9,363.0,60-80%
+Nepal,82.4,405.0,80%+
+Netherlands,65.7,1284.0,60-80%
+Pakistan,57.6,126.0,40-60%
+Palestine,33.5,1076.0,0-40%
+Panama,72.2,2012.0,60-80%
+Peru,85.8,6604.0,80%+
+Russia,54.7,2777.0,40-60%
+South Africa,33.7,1645.0,0-40%
+Spain,85.2,2548.0,80%+
+Sri Lanka,64.6,740.0,60-80%
